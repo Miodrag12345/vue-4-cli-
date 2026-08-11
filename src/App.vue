@@ -1,20 +1,17 @@
 
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
-  <Products />
+<router-view></router-view>
+<router-link to="">Homepage</router-link>
+  <router-link to="/products">Products</router-link>
+
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
-import Products from './components/products.vue'
+
 
 export default {
   name: 'App',
-  components: {
-    HelloWorld,
-    Products
-  }
+
 }
 </script>
 

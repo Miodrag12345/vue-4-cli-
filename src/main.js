@@ -1,20 +1,28 @@
+
 import { createApp } from 'vue'
+import { createRouter, createWebHistory } from 'vue-router'
 import App from './App.vue'
+import HomeView from './views/HomeView.vue'
+import ProductsView from './views/ProductsView.vue'
 
-
-
-const router =createRouter ({
-    history:createWebHistory(),
-    routes:[
+const router = createRouter({
+    history: createWebHistory(),
+    routes: [
         {
-         path:'/',
-         name:'Home',
-         view:HomeView
-
+            path: '/',
+            name: 'Home',
+            component: HomeView,
         },
+        {
+            path: '/products',
+            name: 'Products',
+            component: ProductsView,
+        }
     ],
 });
-createApp(App).use(router)
+
+createApp(App)
+    .use(router)
     .mount('#app')
 
 
