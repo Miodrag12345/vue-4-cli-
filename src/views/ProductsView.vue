@@ -1,11 +1,4 @@
 <template>
-  <div class="products">
-    <h1>Proizvodi</h1>
-  </div>
+  Hello 2
 </template>
 
-<script>
-export default {
-  name: 'ProductsView'
-}
-</script>
