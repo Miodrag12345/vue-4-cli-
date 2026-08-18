@@ -4,6 +4,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import App from './App.vue'
 import HomeView from './views/HomeView.vue'
 import ProductsView from './views/ProductsView.vue'
+import SingleProductsView from "@/views/SingleProductsView.vue";
 
 const router = createRouter({
     history: createWebHistory(),
@@ -17,6 +18,11 @@ const router = createRouter({
             path: '/products',
             name: 'Products',
             component: ProductsView,
+        },
+        {
+            path: '/product/:id',
+            name: 'SingleProduct',
+            component: SingleProductsView
         }
     ],
 });
@@ -24,5 +30,4 @@ const router = createRouter({
 createApp(App)
     .use(router)
     .mount('#app')
-
 
